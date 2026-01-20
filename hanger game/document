@@ -3,3 +3,6 @@ hangman_web/
 ├── app.py
 └── templates/
     └── index.html
+|_____static/
+     |_______style.css
+
